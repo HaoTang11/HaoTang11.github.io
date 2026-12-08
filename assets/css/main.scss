@@ -55,6 +55,10 @@
         display: flex;
         width: 100%;
         order: 2;
+        a {
+            cursor: zoom-in;
+            line-height: 0;
+        }
         img {
             max-width: 400px;
             box-shadow: 3px 3px 6px #888;
@@ -106,4 +110,61 @@ h1:before, .anchor:before {
     color: white;
     background-color: #00369f;
     font-size: .8em;
+}
+
+.paper-zoom {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(0, 0, 0, 0.9);
+    &[hidden] {
+        display: none;
+    }
+}
+
+.paper-zoom__close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    z-index: 2;
+    border: 0;
+    border-radius: 4px;
+    padding: 0.45em 0.9em;
+    background: #fff;
+    color: #111;
+    font-size: 1rem;
+    line-height: 1.2;
+    cursor: pointer;
+}
+
+.paper-zoom__hint {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 16px;
+    z-index: 2;
+    margin: 0;
+    color: #fff;
+    text-align: center;
+    font-size: 0.9rem;
+    pointer-events: none;
+}
+
+.paper-zoom__stage {
+    max-width: 94vw;
+    max-height: 86vh;
+    cursor: grab;
+    touch-action: none;
+    img {
+        display: block;
+        width: auto;
+        height: auto;
+        max-width: none;
+        box-shadow: none;
+        user-select: none;
+        -webkit-user-drag: none;
+    }
 }

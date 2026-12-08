@@ -28,7 +28,7 @@ I am an **Autonomous Driving Engineer** at the **2030 LAB, [Yinwang](https://www
 
 I earned my Master’s degree from the University of Chinese Academy of Sciences, and conducted my research at the Shenzhen Institute of Advanced Technology. Prior to that, I received my Bachelor’s degree with honor from the College of Intelligent Systems Science and Engineering at Harbin Engineering University. My previous research expertise is deeply rooted in classical perception and state estimation, with a specific focus on 6-DoF pose tracking, multi-view geometry, SLAM, and recursive filtering for safety-critical localization.
 
-I have published 2 peer-reviewed SCI journal papers (***IEEE TIM*** , ***MST***), and 3 EI conference papers (***CVPR***, ***MICCAI***, ***IAC***). My recent preprint studies streaming visual memory for generative world-action models <a id='total_cit_badge' style='display:none' href='https://scholar.google.com/citations?user=geO5wcwAAAAJ'><img id='total_cit_img' alt="citations"></a>. I am open for the opportunity of collaboration. Feel free to contact me if there's anything I can help you.
+I have published 2 peer-reviewed SCI journal papers (***IEEE TIM*** , ***MST***), and 3 EI conference papers (***CVPR***, ***MICCAI***, ***IAC***) <a id='total_cit_badge' style='display:none' href='https://scholar.google.com/citations?user=geO5wcwAAAAJ'><img id='total_cit_img' alt="citations"></a>. I am open for the opportunity of collaboration. Feel free to contact me if there's anything I can help you.
 
 <span class='anchor' id='news'></span>
 
@@ -58,7 +58,7 @@ I have published 2 peer-reviewed SCI journal papers (***IEEE TIM*** , ***MST***)
 
 <sup>&#42;</sup>Equal contribution. <sup>&#8224;</sup>Corresponding authors.
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Generative WAM</div><img src='images/streaming-visual-memory.png' alt="Streaming visual memory" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Generative WAM</div><a href='images/streaming-visual-memory.png'><img src='images/streaming-visual-memory.png' alt="Streaming visual memory" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 Streaming Visual Memory for Generative World-Action Models
@@ -68,13 +68,14 @@ Shizhuo Zhang<sup>&#42;</sup>, ..., **Hao Tang**<sup>&#8224;</sup>, ..., Xiaodan
 *arXiv preprint arXiv:2611.40433*, 2026
 
 [**Paper**](https://arxiv.org/abs/2611.40433)
-- fixed-size patch memory with a gated delta rule; one past readout reused across denoising, and only new frames are written
-- 21.3% on six RoboDojo memory tasks (no / window / full: 7.7% / 18.3% / 16.7%), at 1.119 s and about 1.7 GiB less memory than full-history on one RTX 5090
-- 116/120 successes on a Unitree G1-D across six tabletop tasks (30 / 83 / 94)
+- fixed-size patch-level memory with gated delta updates and one historical readout per request
+- incremental writes keep the memory and conditioning length fixed as history grows
+- 21.3% success on six RoboDojo memory tasks, with 1.119 s latency and ~1.7 GiB less GPU memory than full-history
+- 116/120 successes across six Unitree G1-D conditions, outperforming no-, window-, and full-history (30/83/94)
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">VLA model</div><img src='images/percept-wam.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">VLA model</div><a href='images/percept-wam.jpg'><img src='images/percept-wam.jpg' alt="sym" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 Percept-WAM: Perception-Enhanced World-Awareness-Action Model for Robust End-to-End Autonomous Driving
@@ -84,14 +85,14 @@ Jianhua Han, ..., **Hao Tang**, ..., Hang Xu<sup>&#8224;</sup>
 *Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)*, 2026, Accepted 
 
 <strong><span class='show_paper_citations' data='geO5wcwAAAAJ:ufrVoPGSRksC'></span></strong>[**Paper**](https://arxiv.org/abs/2511.19221) [**Video**](https://www.youtube.com/watch?v=YLM0_YLPZxk&t=93s)
-- unified 2D/3D tokenization (World-PV/BEV) with grid-conditioned, IoU-aware decoding
-- streaming inference through a memory-enabled recursive framework
-- action-centric alignment of PV, BEV, and ego-status via World-Action tokens
-- SOTA on nuScenes (perception) and NAVSIM (planning) over diffusion and modular baselines
+- unified World-PV/BEV tokenization with grid-conditioned, IoU-aware decoding
+- memory-enabled recursive inference for temporally consistent perception
+- World-Action tokens align PV, BEV, and ego status with driving actions
+- SOTA perception and planning on nuScenes and NAVSIM
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Vision-based pose tracking</div><img src='images/mst.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Vision-based pose tracking</div><a href='images/mst.jpg'><img src='images/mst.jpg' alt="sym" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 Monocular-vision-based non-cooperative spacecraft tracking for close-proximity missions
@@ -101,14 +102,14 @@ Monocular-vision-based non-cooperative spacecraft tracking for close-proximity m
 *Measurement Science and Technology*, 2025, Published
 
 <strong><span class='show_paper_citations' data='geO5wcwAAAAJ:_FxGoFyzp5QC'></span></strong>[**Paper**](https://iopscience.iop.org/article/10.1088/1361-6501/ae1a06/meta)
-- offline parameterization of 3D boundaries and contours from the spacecraft mesh
-- 2D-3D correspondence from local geometry and intensity, without GPU rendering
-- SO(3) pose by Newton's method, refined with a CTRV Cubature Kalman Filter
-- 0.6°/0.5% tracking error at 0.002 s per frame
+- 3D boundary and contour parameterization from the spacecraft mesh
+- rendering-free 2D-3D matching using geometric and intensity consistency
+- Newton-based SO(3) pose estimation with CTRV Cubature Kalman filtering
+- 0.6°/0.5% tracking error at 2 ms per frame
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Vision-based medical navigation</div><img src='images/paper4.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Vision-based medical navigation</div><a href='images/paper4.gif'><img src='images/paper4.gif' alt="sym" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Marker-less Head Pose Tracking for Image-guided Cerebral Artery Navigation](https://link.springer.com/chapter/10.1007/978-3-032-05114-1_34)
@@ -118,13 +119,13 @@ Qiuyin Wang, Pandeng Zhang, Dewei Chen, **Hao Tang**, Chang Liu<sup>&#8224;</sup
 *International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI)*, 2025, Accepted
 
 <strong><span class='show_paper_citations' data='geO5wcwAAAAJ:LkGwnXOMwfcC'></span></strong>[**Paper**](https://papers.miccai.org/miccai-2025/paper/1763_paper.pdf) 
-- 3D facial model from preoperative MRI, encoded by a thin-plate spline
-- RGBD-to-model registration by maximum weight matching
-- real-time pose tracking by SCKF-ICP fusion
+- 3D facial model reconstructed from preoperative MRI
+- thin-plate spline descriptors and maximum-weight matching for RGB-D registration
+- real-time head pose tracking through SCKF-ICP fusion
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Vision-based pose tracking</div><img src='images/paper3.gif' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Vision-based pose tracking</div><a href='images/paper3.gif'><img src='images/paper3.gif' alt="sym" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 Real-time Monocular 3D Pose Tracking for Non-cooperative Spacecraft in Close Range
@@ -134,14 +135,14 @@ Real-time Monocular 3D Pose Tracking for Non-cooperative Spacecraft in Close Ran
 *IEEE Transactions on Instrumentation and Measurement*, 2025, Published 
 
 <strong><span class='show_paper_citations' data='geO5wcwAAAAJ:WF5omc3nYNoC'></span></strong>[**Paper**](https://ieeexplore.ieee.org/abstract/document/11002620)
-- automatic parameterization of 3D boundaries and contours from the mesh
-- 2D-3D correspondence by a conditional linear random field
-- real-time SE(3) pose by Newton's method, with first-order covariance
-- ESKF with second-order autoregression on SE(3)
+- automatic 3D boundary and contour parameterization from the spacecraft mesh
+- 2D-3D matching with a conditional linear random field
+- Newton-based real-time SE(3) pose estimation with first-order covariance
+- ESKF fusion with second-order autoregression on SE(3)
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Vision-based pose tracking</div><img src='images/iac.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Vision-based pose tracking</div><a href='images/iac.png'><img src='images/iac.png' alt="sym" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Model-based visual 3D pose tracking of non-cooperative spacecraft in Close Range](https://iafastro.directory/iac/paper/id/77170/summary/)
@@ -151,10 +152,9 @@ Chang Liu<sup>&#8224;</sup>, **Hao Tang**
 *Proceedings of the 74th International Astronautical Congress (IAC)*, 2023, Published 
 
 <strong><span class='show_paper_citations' data='geO5wcwAAAAJ:eQOLeE2rZwMC'></span></strong>[**Paper**](https://www.engineeringvillage.com/app/doc/?docid=cpx_M6d3c13d618e770d7715M650410178165153&pageSize=25&index=1&searchId=a9df5555e93749cc9b9c6dc33dedf516&resultsCount=1&usageZone=resultslist&usageOrigin=searchresults&searchType=Quick)
-- automatic parameterization of the spacecraft's 3D boundaries and contour
-- correspondence from a truncated Gaussian
-- real-time pose by minimizing segment-to-line distance
-- first-order inference of the pose covariance
+- automatic 3D boundary and contour parameterization from the spacecraft mesh
+- truncated Gaussian modeling for data correspondence
+- real-time segment-to-line pose estimation with first-order covariance
 </div>
 </div>
 
