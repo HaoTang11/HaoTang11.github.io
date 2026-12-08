@@ -68,10 +68,9 @@ Shizhuo Zhang<sup>&#42;</sup>, ..., **Hao Tang**<sup>&#8224;</sup>, ..., Xiaodan
 *arXiv preprint arXiv:2611.40433*, 2026
 
 [**Paper**](https://arxiv.org/abs/2611.40433)
-- fixed-size patch-level memory with gated delta updates and one historical readout per request
-- incremental writes keep the memory and conditioning length fixed as history grows
-- 21.3% success on six RoboDojo memory tasks, with 1.119 s latency and ~1.7 GiB less GPU memory than full-history
-- 116/120 successes across six Unitree G1-D conditions, outperforming no-, window-, and full-history (30/83/94)
+- fixed-size streaming memory for diffusion WAMs, requiring no backbone changes and only one memory read per request
+- 21.3% success on six RoboDojo tasks and 116/120 across six Unitree G1-D conditions, outperforming no-, window-, and full-history baselines
+- 1.119 s median latency (3.9× faster) with ~1.7 GiB less GPU memory overhead than full-history on one RTX 5090
 </div>
 </div>
 
