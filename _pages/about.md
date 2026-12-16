@@ -56,9 +56,18 @@ I have published 2 peer-reviewed SCI journal papers (***IEEE TIM*** , ***MST***)
 
 # 📝 Publications 
 
+<div id="publication-filters" role="group" aria-label="Filter publications by topic" hidden>
+  <button type="button" data-publication-filter="all" aria-pressed="true">All</button>
+  <button type="button" data-publication-filter="vla" aria-pressed="false">VLA</button>
+  <button type="button" data-publication-filter="wam" aria-pressed="false">WAM</button>
+  <button type="button" data-publication-filter="pose-tracking" aria-pressed="false">Visual Pose Tracking</button>
+  <span class="screen-reader-text" role="status"></span>
+</div>
+<script src="{{ '/assets/js/publication-filters.js' | relative_url }}" defer></script>
+
 <sup>&#42;</sup>Equal contribution. <sup>&#8224;</sup>Corresponding authors.
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Generative WAM</div><a href='images/streaming-visual-memory.png'><img src='images/streaming-visual-memory.png' alt="Streaming visual memory" width="100%"></a></div></div>
+<div class='paper-box' data-publication-topic="wam"><div class='paper-box-image'><div><div class="badge">Generative WAM</div><a href='images/streaming-visual-memory.png'><img src='images/streaming-visual-memory.png' alt="Streaming visual memory" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 Streaming Visual Memory for Generative World-Action Models
@@ -74,14 +83,14 @@ Shizhuo Zhang<sup>&#42;</sup>, ..., **Hao Tang**<sup>&#8224;</sup>, ..., Xiaodan
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">VLA model</div><a href='images/percept-wam.jpg'><img src='images/percept-wam.jpg' alt="sym" width="100%"></a></div></div>
+<div class='paper-box' data-publication-topic="vla"><div class='paper-box-image'><div><div class="badge">Driving VLA</div><a href='images/percept-wam.jpg'><img src='images/percept-wam.jpg' alt="sym" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 Percept-WAM: Perception-Enhanced World-Awareness-Action Model for Robust End-to-End Autonomous Driving
 
 Jianhua Han, ..., **Hao Tang**, ..., Hang Xu<sup>&#8224;</sup>
 
-*Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)*, 2026, Accepted 
+*Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)*, 2026, Accepted (**CCF-A**)
 
 <strong><span class='show_paper_citations' data='geO5wcwAAAAJ:ufrVoPGSRksC'></span></strong>[**Paper**](https://arxiv.org/abs/2511.19221) [**Video**](https://www.youtube.com/watch?v=YLM0_YLPZxk&t=93s)
 - unified World-PV/BEV tokenization with grid-conditioned, IoU-aware decoding
@@ -91,14 +100,14 @@ Jianhua Han, ..., **Hao Tang**, ..., Hang Xu<sup>&#8224;</sup>
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Vision-based pose tracking</div><a href='images/mst.jpg'><img src='images/mst.jpg' alt="sym" width="100%"></a></div></div>
+<div class='paper-box' data-publication-topic="pose-tracking"><div class='paper-box-image'><div><div class="badge">Spacecraft Pose Tracking</div><a href='images/mst.jpg'><img src='images/mst.jpg' alt="sym" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 Monocular-vision-based non-cooperative spacecraft tracking for close-proximity missions
 
 **Hao Tang**, Chang Liu<sup>&#8224;</sup>, Qiuying Wang, Weiduo Hu
 
-*Measurement Science and Technology*, 2025, Published
+*Measurement Science and Technology*, 2025, Published (**JCR Q1**)
 
 <strong><span class='show_paper_citations' data='geO5wcwAAAAJ:_FxGoFyzp5QC'></span></strong>[**Paper**](https://iopscience.iop.org/article/10.1088/1361-6501/ae1a06/meta)
 - 3D boundary and contour parameterization from the spacecraft mesh
@@ -108,14 +117,14 @@ Monocular-vision-based non-cooperative spacecraft tracking for close-proximity m
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Vision-based medical navigation</div><a href='images/paper4.gif'><img src='images/paper4.gif' alt="sym" width="100%"></a></div></div>
+<div class='paper-box' data-publication-topic="pose-tracking"><div class='paper-box-image'><div><div class="badge">Medical Navigation</div><a href='images/paper4.gif'><img src='images/paper4.gif' alt="sym" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Marker-less Head Pose Tracking for Image-guided Cerebral Artery Navigation](https://link.springer.com/chapter/10.1007/978-3-032-05114-1_34)
 
 Qiuyin Wang, Pandeng Zhang, Dewei Chen, **Hao Tang**, Chang Liu<sup>&#8224;</sup>, Jia Liu<sup>&#8224;</sup>
 
-*International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI)*, 2025, Accepted
+*International Conference on Medical Image Computing and Computer Assisted Intervention (MICCAI)*, 2025, Accepted (**CCF-B**)
 
 <strong><span class='show_paper_citations' data='geO5wcwAAAAJ:LkGwnXOMwfcC'></span></strong>[**Paper**](https://papers.miccai.org/miccai-2025/paper/1763_paper.pdf) 
 - 3D facial model reconstructed from preoperative MRI
@@ -124,14 +133,14 @@ Qiuyin Wang, Pandeng Zhang, Dewei Chen, **Hao Tang**, Chang Liu<sup>&#8224;</sup
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Vision-based pose tracking</div><a href='images/paper3.gif'><img src='images/paper3.gif' alt="sym" width="100%"></a></div></div>
+<div class='paper-box' data-publication-topic="pose-tracking"><div class='paper-box-image'><div><div class="badge">Spacecraft Pose Tracking</div><a href='images/paper3.gif'><img src='images/paper3.gif' alt="sym" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 Real-time Monocular 3D Pose Tracking for Non-cooperative Spacecraft in Close Range
 
 **Hao Tang**, Chang Liu<sup>&#8224;</sup>, Jia Liu, Pandeng Zhang, Weiduo Hu 
 
-*IEEE Transactions on Instrumentation and Measurement*, 2025, Published 
+*IEEE Transactions on Instrumentation and Measurement*, 2025, Published (**JCR Q1**)
 
 <strong><span class='show_paper_citations' data='geO5wcwAAAAJ:WF5omc3nYNoC'></span></strong>[**Paper**](https://ieeexplore.ieee.org/abstract/document/11002620)
 - automatic 3D boundary and contour parameterization from the spacecraft mesh
@@ -141,14 +150,14 @@ Real-time Monocular 3D Pose Tracking for Non-cooperative Spacecraft in Close Ran
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Vision-based pose tracking</div><a href='images/iac.png'><img src='images/iac.png' alt="sym" width="100%"></a></div></div>
+<div class='paper-box paper-box-last' data-publication-topic="pose-tracking"><div class='paper-box-image'><div><div class="badge">Spacecraft Pose Tracking</div><a href='images/iac.png'><img src='images/iac.png' alt="sym" width="100%"></a></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Model-based visual 3D pose tracking of non-cooperative spacecraft in Close Range](https://iafastro.directory/iac/paper/id/77170/summary/)
 
 Chang Liu<sup>&#8224;</sup>, **Hao Tang**
 
-*Proceedings of the 74th International Astronautical Congress (IAC)*, 2023, Published 
+*Proceedings of the 74th International Astronautical Congress (IAC)*, 2023, Published
 
 <strong><span class='show_paper_citations' data='geO5wcwAAAAJ:eQOLeE2rZwMC'></span></strong>[**Paper**](https://www.engineeringvillage.com/app/doc/?docid=cpx_M6d3c13d618e770d7715M650410178165153&pageSize=25&index=1&searchId=a9df5555e93749cc9b9c6dc33dedf516&resultsCount=1&usageZone=resultslist&usageOrigin=searchresults&searchType=Quick)
 - automatic 3D boundary and contour parameterization from the spacecraft mesh
@@ -156,6 +165,13 @@ Chang Liu<sup>&#8224;</sup>, **Hao Tang**
 - real-time segment-to-line pose estimation with first-order covariance
 </div>
 </div>
+
+<span class='anchor' id='academic-service'></span>
+
+# 🤝 Academic Service
+- Reviewer
+  - Conference: ICRA
+  - Journal: IEEE RA-L
 
 <span class='anchor' id='honors-and-awards'></span>
 
